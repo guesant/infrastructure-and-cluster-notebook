@@ -14,28 +14,28 @@
     "lint": "npm run lint:md && npm run lint:mdx"
   },
   "dependencies": {
-    "@astrojs/react": "^6.0.1",
-    "@astrojs/starlight": "^0.41.3",
-    "@iconify-icons/lucide": "^1.2.135",
+    "@astrojs/react": "^6.0.4",
+    "@astrojs/starlight": "^0.41.7",
+    "@iconify-icons/lucide": "^2.0.1",
     "@iconify/react": "^6.0.2",
-    "@radix-ui/react-dialog": "^1.1.19",
+    "@radix-ui/react-dialog": "^1.1.23",
     "age-encryption": "^0.3.0",
-    "astro": "^7.0.2",
+    "astro": "^7.2.4",
     "astro-mermaid": "^2.1.0",
     "clipboard": "^2.0.11",
     "clsx": "^2.1.1",
-    "mermaid": "^11.4.0",
-    "monaco-editor": "^0.53.0",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7",
-    "sharp": "^0.34.5"
+    "mermaid": "^11.17.0",
+    "monaco-editor": "^0.56.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "sharp": "^0.35.3"
   },
   "devDependencies": {
-    "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0",
-    "eslint": "^9.18.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.5",
+    "eslint": "^10.9.0",
     "eslint-plugin-mdx": "^3.8.1",
-    "markdownlint-cli2": "^0.23.1"
+    "markdownlint-cli2": "^0.23.2"
   },
   "allowScripts": {
     "esbuild@0.28.1": true,
